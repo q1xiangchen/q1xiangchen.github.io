@@ -227,6 +227,7 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
     <div class="work__desc"><span>Out-of-view</span> (OOV) VQA asks MLLMs to reason about objects, activities, and scenes beyond the visible frame of an image. We build a VQA synthesis pipeline to construct <span>OpenView-Dataset</span>, and a <span>human-annotated</span> <span>OpenView-Bench</span> for evaluation.</div>
     <div class="work__links">
       <a href="https://arxiv.org/abs/2512.18563">Paper</a>
+      <a href="https://openview-2026.github.io/">Project Page</a>
       <a href="https://github.com/openview-2026/code">Code</a>
       <a href="https://huggingface.co/datasets/openview2026/OpenView_data">Data</a>
     </div>
