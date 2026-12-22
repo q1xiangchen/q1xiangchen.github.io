@@ -150,6 +150,7 @@ a:hover, a:active {
 }
 
 .work__authors b {
+  font-weight: normal;
   text-decoration: underline;
 }
 
