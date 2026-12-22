@@ -192,7 +192,7 @@ a:hover, a:active {
 
 Qixiang Chen is a second-year Ph.D. student in the Department of Data Science and AI at [Monash University](https://www.monash.edu/), supervised by [Prof. Jianfei Cai](https://jianfei-cai.github.io/) and [Dr. Jingwen Ye](https://jngwenye.github.io/). Before that, he received his Bachelor of Advanced Computing (Honours), majoring in Computer Vision and Machine Learning, from the [Australian National University](https://www.anu.edu.au/).
 
-His research interests include multimodal learning, 3D spatial reasoning, vision-language models, and video understanding.
+His research interests lie in multimodal learning and vision-language models, with a particular focus on improving their capabilities in 3D spatial reasoning and video understanding.
 
 
 <h1 class="section-title">Education</h1>
@@ -228,7 +228,7 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
     <div class="work__links">
       <a href="https://arxiv.org/abs/2512.18563">Paper</a>
       <a href="https://openview-2026.github.io/">Project Page</a>
-      <a href="https://github.com/openview-2026/code">Code</a>
+      <a href="https://github.com/q1xiangchen/OpenView">Code</a>
       <a href="https://huggingface.co/datasets/openview2026/OpenView_data">Data</a>
     </div>
   </div>
