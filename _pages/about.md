@@ -24,28 +24,11 @@ a:hover, a:active {
   margin-top: 1.5em;
 }
 
-/* inset the bio and education text to line up with the work cards' content */
-.page__content > p,
+/* everything starts at the left edge; the card padding is the only indent */
 .page__content > ul {
-  margin-left: 2.0em;
-  margin-right: 1.6em;
-}
-
-/* start the bullets at the same left edge as the bio text */
-.page__content > ul {
+  margin-left: 0;
   padding-left: 0;
   list-style: none;
-}
-
-.page__content > ul > li {
-  position: relative;
-  padding-left: 1.1em;
-}
-
-.page__content > ul > li::before {
-  content: "•";
-  position: absolute;
-  left: 0;
 }
 
 .work {
@@ -53,10 +36,9 @@ a:hover, a:active {
   align-items: center;
   gap: 1.2em;
   margin: 0 0 1.2em;
-  padding: 1em 1.2em;
+  padding: 1.2em;
   border: 1px solid #dfe3e8;
   border-radius: 8px;
-  font-size: 0.95em;
   line-height: 1.5;
 }
 
@@ -136,7 +118,6 @@ a:hover, a:active {
 }
 
 .work__title {
-  font-size: 1.15em;
   font-weight: bold;
   line-height: 1.35;
   margin-bottom: 0.15em;
@@ -162,7 +143,7 @@ a:hover, a:active {
 
 .work__desc {
   margin-top: 0.3em;
-  color: #767c82;
+  color: #5c6166;
 }
 
 .work__links {
@@ -173,7 +154,7 @@ a:hover, a:active {
   display: inline-block;
   margin: 0 0.4em 0.3em 0;
   padding: 0.1em 0.7em;
-  font-size: 0.8em;
+  font-size: 0.8rem;
   color: #c0490a;
   background: #fdf0e6;
   border: 1px solid #f6cfae;

@@ -55,10 +55,12 @@
 
 .page__footer-copyright {
   font-family: $global-font-family;
-  font-size: $type-size-7;
+  font-size: $font-small;
 }
 
 .page__footer-follow {
+  font-size: $font-small;
+
   ul {
     margin: 0;
     padding: 0;

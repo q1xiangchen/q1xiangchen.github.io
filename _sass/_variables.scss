@@ -42,6 +42,11 @@ $type-size-6                : 0.75em;   // ~12px
 $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
+/* the only three sizes used on the site; rem so they never compound when nested */
+$font-large                 : 1.5rem;   // section headings
+$font-medium                : 1rem;     // body text
+$font-small                 : 0.8rem;   // sidebar details, link pills, footer
+
 
 /*
    Colors

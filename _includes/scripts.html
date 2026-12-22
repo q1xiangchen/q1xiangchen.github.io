@@ -2,9 +2,9 @@
 
 <script>
   $(function () {
-    /* expose the sticky masthead height to CSS (anchor offsets, sticky sidebar) */
+    /* expose the sticky masthead height to CSS (anchor offsets, sticky sidebar); offsetHeight is 0 while the bar is hidden on phones, jQuery's outerHeight is not */
     var setMastheadHeight = function () {
-      document.documentElement.style.setProperty('--masthead-h', $('.masthead').outerHeight() + 'px');
+      document.documentElement.style.setProperty('--masthead-h', $('.masthead')[0].offsetHeight + 'px');
     };
     setMastheadHeight();
     $(window).on('resize', setMastheadHeight);
@@ -17,7 +17,7 @@
     });
     var sections = navLinks.map(function () { return document.getElementById(this.hash.slice(1)); }).get();
     var updateActive = function () {
-      var line = $('.masthead').outerHeight() + 40;
+      var line = $('.masthead')[0].offsetHeight + 40;
       var current = sections[0];
       sections.forEach(function (sec) {
         if (sec.getBoundingClientRect().top <= line) current = sec;
