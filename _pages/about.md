@@ -31,6 +31,27 @@ a:hover, a:active {
   list-style: none;
 }
 
+/* line breaks: keep names, dates and hyphenated words whole, avoid a lone word on the last line */
+.page__content > ul em,
+.work__authors b,
+.work__authors span,
+.work__venue span,
+.work__desc span {
+  white-space: nowrap;
+}
+
+.page__content > p,
+.page__content > ul > li,
+.work__authors,
+.work__venue,
+.work__desc {
+  text-wrap: pretty;
+}
+
+.work__title {
+  text-wrap: balance;
+}
+
 .work {
   display: flex;
   align-items: center;
@@ -185,9 +206,9 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
   <div class="work__thumb"><a class="work-zoom" href="/images/works/full/seek-and-view.jpg" title="Passive View-and-Reason vs. our Seek-and-View reasoning"><img src="/images/works/seek-and-view.jpg" alt="Passive View-and-Reason vs. our Seek-and-View reasoning"></a></div>
   <div class="work__body">
     <div class="work__title">Seek-and-View Reasoning for Multi-View Spatial Understanding</div>
-    <div class="work__authors"><b>Qixiang Chen</b>, Cheng Zhang, Fucai Ke, Chi-Wing Fu, Jianfei Cai, Jingwen Ye</div>
+    <div class="work__authors"><b>Qixiang Chen</b>, <span>Cheng Zhang</span>, <span>Fucai Ke</span>, <span>Chi-Wing Fu</span>, <span>Jianfei Cai</span>, <span>Jingwen Ye</span></div>
     <div class="work__venue">arXiv preprint, 2026</div>
-    <div class="work__desc">A Seek-and-View reasoning paradigm that seeks a question-relevant view to make the spatial evidence directly observable, realized by Vantage, a training-free and model-agnostic framework coupling VLM reasoning with a 3D foundation model.</div>
+    <div class="work__desc">A <span>Seek-and-View</span> reasoning paradigm that seeks a <span>question-relevant</span> view to make the spatial evidence directly observable, realized by Vantage, a <span>training-free</span> and <span>model-agnostic</span> framework coupling VLM reasoning with a 3D foundation model.</div>
     <div class="work__links">
       <a href="https://arxiv.org/abs/2610.11810">Paper</a>
       <a href="https://seekandview2026.github.io">Project Page</a>
@@ -200,9 +221,9 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
   <div class="work__thumb"><a class="work-zoom" href="/images/works/full/openview.jpg" title="Out-of-view VQA examples and MLLM vs. human accuracy"><img src="/images/works/openview.jpg" alt="Out-of-view VQA examples and MLLM vs. human accuracy"></a></div>
   <div class="work__body">
     <div class="work__title">OpenView: Empowering MLLMs with Out-of-view VQA</div>
-    <div class="work__authors"><b>Qixiang Chen</b>, Cheng Zhang, Chi-Wing Fu, Jingwen Ye, Jianfei Cai</div>
-    <div class="work__venue">The 40th Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations &amp; Datasets Track</div>
-    <div class="work__desc">Out-of-view (OOV) VQA asks MLLMs to reason about objects, activities, and scenes beyond the visible frame of an image. We build a VQA synthesis pipeline to construct OpenView-Dataset, and a human-annotated OpenView-Bench for evaluation.</div>
+    <div class="work__authors"><b>Qixiang Chen</b>, <span>Cheng Zhang</span>, <span>Chi-Wing Fu</span>, <span>Jingwen Ye</span>, <span>Jianfei Cai</span></div>
+    <div class="work__venue">NeurIPS 2026, Evaluations &amp; Datasets Track</div>
+    <div class="work__desc"><span>Out-of-view</span> (OOV) VQA asks MLLMs to reason about objects, activities, and scenes beyond the visible frame of an image. We build a VQA synthesis pipeline to construct <span>OpenView-Dataset</span>, and a <span>human-annotated</span> <span>OpenView-Bench</span> for evaluation.</div>
     <div class="work__links">
       <a href="https://arxiv.org/abs/2512.18563">Paper</a>
       <a href="https://github.com/openview-2026/code">Code</a>
@@ -215,9 +236,9 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
   <div class="work__thumb"><a class="work-zoom" href="/images/works/full/vau-r1.jpg" title="VAU-R1 overview"><img src="/images/works/vau-r1.jpg" alt="VAU-R1 overview"></a></div>
   <div class="work__body">
     <div class="work__title">VAU-R1: Advancing Video Anomaly Understanding via Reinforcement Fine-Tuning</div>
-    <div class="work__authors">Liyun Zhu, <b>Qixiang Chen</b>, Xi Shen, Xiaodong Cun</div>
+    <div class="work__authors"><span>Liyun Zhu</span>, <b>Qixiang Chen</b>, <span>Xi Shen</span>, <span>Xiaodong Cun</span></div>
     <div class="work__venue">arXiv preprint, 2025</div>
-    <div class="work__desc">A reinforcement fine-tuning framework that strengthens MLLM reasoning for video anomaly understanding, together with VAU-Bench, the first large-scale Chain-of-Thought benchmark for anomaly reasoning.</div>
+    <div class="work__desc">A reinforcement <span>fine-tuning</span> framework that strengthens MLLM reasoning for video anomaly understanding, together with <span>VAU-Bench</span>, the first <span>large-scale</span> <span>Chain-of-Thought</span> benchmark for anomaly reasoning.</div>
     <div class="work__links">
       <a href="https://arxiv.org/abs/2505.23504">Paper</a>
       <a href="https://q1xiangchen.github.io/VAU-R1/">Project Page</a>
@@ -231,9 +252,9 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
   <div class="work__thumb"><a class="work-zoom" href="/images/works/full/motion-prompts.jpg" title="Video motion prompts pipeline"><img src="/images/works/motion-prompts.jpg" alt="Video motion prompts pipeline"></a></div>
   <div class="work__body">
     <div class="work__title">Motion meets Attention: Video Motion Prompts</div>
-    <div class="work__authors"><b>Qixiang Chen</b>, Lei Wang, Piotr Koniusz, Tom Gedeon</div>
-    <div class="work__venue">The 16th Asian Conference on Machine Learning (ACML 2024) <br> <span class="highlight">Long Presentation (5.67%)</span></div>
-    <div class="work__desc">A plug-and-play motion prompt layer that turns frame differencing maps into attention maps, so video models focus on the motion that matters for fine-grained action recognition.</div>
+    <div class="work__authors"><b>Qixiang Chen</b>, <span>Lei Wang</span>, <span>Piotr Koniusz</span>, <span>Tom Gedeon</span></div>
+    <div class="work__venue">ACML 2024, <span class="highlight">Long Presentation (5.67%)</span></div>
+    <div class="work__desc">A <span>plug-and-play</span> motion prompt layer that turns frame differencing maps into attention maps, so video models focus on the motion that matters for <span>fine-grained</span> action recognition.</div>
     <div class="work__links">
       <a href="https://arxiv.org/abs/2407.03179">Paper</a>
       <a href="https://q1xiangchen.github.io/motion-prompts/">Project Page</a>
@@ -249,7 +270,7 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
   <div class="work__body">
     <div class="work__title">PainterApp: Stroke Painting Algorithms with Shader Enhancements</div>
     <div class="work__venue">Course Project, COMP4610 Computer Graphics, ANU, 2024</div>
-    <div class="work__desc">Stroke-based painting algorithms with shader enhancements that render photographs as realistic digital paintings, in both 2D and 3D.</div>
+    <div class="work__desc"><span>Stroke-based</span> painting algorithms with shader enhancements that render photographs as realistic digital paintings, in both 2D and 3D.</div>
     <div class="work__links">
       <a href="/files/cg_report.pdf">Report</a>
       <a href="https://github.com/huilchen/paintercpp">Code</a>
@@ -261,8 +282,8 @@ His research interests include multimodal learning, 3D spatial reasoning, vision
   <div class="work__thumb"><a class="work-zoom" href="/images/works/full/vehicle-translation.jpg" title="Vehicle-X to VeRi translation results"><img src="/images/works/vehicle-translation.jpg" alt="Vehicle-X to VeRi translation results"></a></div>
   <div class="work__body">
     <div class="work__title">Vehicle Image Translation: Adapting Synthetic Styles to Real-World Scenarios</div>
-    <div class="work__venue">Course Project, COMP4660 Neural Networks, Deep Learning and Bio-inspired Computing, ANU, 2023</div>
-    <div class="work__desc">CycleGAN-based translation of synthetic Vehicle-X images into the style of the real-world VeRi dataset, improving domain adaptation for vehicle recognition.</div>
+    <div class="work__venue">Course Project, COMP4660 Neural Networks, Deep Learning and <span>Bio-inspired</span> Computing, ANU, 2023</div>
+    <div class="work__desc"><span>CycleGAN-based</span> translation of synthetic <span>Vehicle-X</span> images into the style of the <span>real-world</span> VeRi dataset, improving domain adaptation for vehicle recognition.</div>
     <div class="work__links">
       <a href="/files/I2I_report.pdf">Report</a>
       <a href="https://github.com/q1xiangchen/CycleGAN_vehicle">Code</a>
